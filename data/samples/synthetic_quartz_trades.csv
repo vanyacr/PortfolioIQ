@@ -1,0 +1,57 @@
+Order Line|Beneficiary|Asset|Listed Entity|Classification|Movement|Lots|Price Paise|Iso|Value Dt
+QU-000|Demo Owner A|nse:infy|Infosys|Technology|IN|98|138_749|INR|20240122
+QU-001|Demo Owner A|INFY|Infosys|Technology|IN|22|146_063|INR|20250423
+QU-010|Demo Owner A| HDFCBANK-EQ |HDFC Bank|Financials|IN|41|138_672|INR|20240212
+QU-011|Demo Owner A|HDFCBANK|HDFC Bank|Financials|IN|22|186_396|INR|20250508
+QU-012|Demo Owner A|HDFCBANK|HDFC Bank|Financials|OUT|39|163_290|INR|20251005
+QU-030|Demo Owner A|RELIANCE|Reliance Industries|Energy|IN|104|135_024|INR|20240407
+QU-031|Demo Owner A|RELIANCE|Reliance Industries|Energy|IN|23|120_845|INR|20250703
+QU-040|Demo Owner A|NTPC|NTPC|Energy|IN|45|29_634|INR|20240512
+QU-041|Demo Owner A|NTPC|NTPC|Energy|IN|16|33_763|INR|20250809
+QU-042|Demo Owner A|NTPC|NTPC|Energy|OUT|35|29_366|INR|20250918
+QU-050|Demo Owner A|TATAMOTORS|Tata Motors|Consumer Discretionary|IN|48|64_171|INR|20240621
+QU-051|Demo Owner A|TATAMOTORS|Tata Motors|Consumer Discretionary|IN|18|77_087|INR|20250108
+QU-052|Demo Owner A|TATAMOTORS|Tata Motors|Consumer Discretionary|OUT|22|67_014|INR|20251021
+QU-100|Demo Owner B|nse:infy|Infosys|Technology|IN|92|129_950|INR|20240211
+QU-101|Demo Owner B|INFY|Infosys|Technology|IN|19|134_328|INR|20250422
+QU-102|Demo Owner B|INFY|Infosys|Technology|OUT|70|130_000|INR|20250921
+QU-120|Demo Owner B|ICICIBANK|ICICI Bank|Financials|IN|53|94_283|INR|20240403
+QU-121|Demo Owner B|ICICIBANK|ICICI Bank|Financials|IN|16|114_896|INR|20250623
+QU-130|Demo Owner B|RELIANCE|Reliance Industries|Energy|IN|108|146_538|INR|20240512
+QU-131|Demo Owner B|RELIANCE|Reliance Industries|Energy|IN|42|123_373|INR|20250724
+QU-132|Demo Owner B|RELIANCE|Reliance Industries|Energy|OUT|58|123_388|INR|20251203
+QU-140|Demo Owner B|NTPC|NTPC|Energy|IN|89|37_487|INR|20240611
+QU-141|Demo Owner B|NTPC|NTPC|Energy|IN|3|34_060|INR|20250807
+QU-142|Demo Owner B|NTPC|NTPC|Energy|OUT|69|34_412|INR|20250913
+QU-150|Demo Owner B|TATAMOTORS|Tata Motors|Consumer Discretionary|IN|88|84_259|INR|20240706
+QU-151|Demo Owner B|TATAMOTORS|Tata Motors|Consumer Discretionary|IN|17|64_156|INR|20250120
+QU-210|Demo Owner C| HDFCBANK-EQ |HDFC Bank|Financials|IN|65|177_152|INR|20240413
+QU-211|Demo Owner C|HDFCBANK|HDFC Bank|Financials|IN|11|183_331|INR|20250514
+QU-220|Demo Owner C|ICICIBANK|ICICI Bank|Financials|IN|33|124_215|INR|20240523
+QU-221|Demo Owner C|ICICIBANK|ICICI Bank|Financials|IN|10|109_719|INR|20250608
+QU-222|Demo Owner C|ICICIBANK|ICICI Bank|Financials|OUT|28|105_570|INR|20251116
+QU-230|Demo Owner C|RELIANCE|Reliance Industries|Energy|IN|102|151_693|INR|20240623
+QU-231|Demo Owner C|RELIANCE|Reliance Industries|Energy|IN|23|127_263|INR|20250710
+QU-232|Demo Owner C|RELIANCE|Reliance Industries|Energy|OUT|83|119_571|INR|20251210
+QU-240|Demo Owner C|NTPC|NTPC|Energy|IN|95|35_640|INR|20240724
+QU-241|Demo Owner C|NTPC|NTPC|Energy|IN|33|38_134|INR|20250819
+QU-300|Demo Owner D|nse:infy|Infosys|Technology|IN|71|148_929|INR|20240419
+QU-301|Demo Owner D|INFY|Infosys|Technology|IN|25|172_313|INR|20250410
+QU-310|Demo Owner D| HDFCBANK-EQ |HDFC Bank|Financials|IN|107|183_283|INR|20240525
+QU-311|Demo Owner D|HDFCBANK|HDFC Bank|Financials|IN|4|160_168|INR|20250512
+QU-312|Demo Owner D|HDFCBANK|HDFC Bank|Financials|OUT|83|177_145|INR|20251006
+QU-320|Demo Owner D|ICICIBANK|ICICI Bank|Financials|IN|86|97_335|INR|20240625
+QU-321|Demo Owner D|ICICIBANK|ICICI Bank|Financials|IN|12|99_458|INR|20250615
+QU-322|Demo Owner D|ICICIBANK|ICICI Bank|Financials|OUT|81|125_258|INR|20251114
+QU-330|Demo Owner D|RELIANCE|Reliance Industries|Energy|IN|60|134_971|INR|20240716
+QU-331|Demo Owner D|RELIANCE|Reliance Industries|Energy|IN|11|122_117|INR|20250715
+QU-350|Demo Owner D|TATAMOTORS|Tata Motors|Consumer Discretionary|IN|92|69_121|INR|20240118
+QU-351|Demo Owner D|TATAMOTORS|Tata Motors|Consumer Discretionary|IN|19|72_073|INR|20250104
+QU-352|Demo Owner D|TATAMOTORS|Tata Motors|Consumer Discretionary|OUT|36|66_313|INR|20251017
+quartz-identical-legitimate|Demo Owner A|nse:infy|Infosys|Technology|IN|98|138_749|INR|20240122
+QU-000|Demo Owner A|nse:infy|Infosys|Technology|IN|98|138_749|INR|20240122
+quartz-missing||nse:infy|Infosys|Technology|IN|98|138_749|INR|20240122
+quartz-bad-quantity|Demo Owner A|nse:infy|Infosys|Technology|IN|-5|138_749|INR|20240122
+quartz-bad-date|Demo Owner A|nse:infy|Infosys|Technology|IN|98|138_749|INR|missing-date
+quartz-bad-currency|Demo Owner A|nse:infy|Infosys|Technology|IN|98|138_749|USD|20240122
+quartz-oversell|Demo Owner A|nse:infy|Infosys|Technology|OUT|5000|138_749|INR|20240122

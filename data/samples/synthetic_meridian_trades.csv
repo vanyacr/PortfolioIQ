@@ -1,0 +1,61 @@
+Deal Number,Portfolio,Scrip Code,Scrip Description,Market Bucket,Direction,Filled Qty,Net Rate,Denomination,Booked On
+ME-000,Demo Owner A, tcs.ns ,Tata Consultancy Services,Technology,LONG,74,4 025.74,INR,05-Jan-2024
+ME-001,Demo Owner A,TCS,Tata Consultancy Services,Technology,LONG,16,3 500.15,INR,06-Mar-2025
+ME-010,Demo Owner A, HDFCBANK-EQ ,HDFC Bank,Financials,LONG,102,1 771.81,INR,11-Feb-2024
+ME-011,Demo Owner A,HDFCBANK,HDFC Bank,Financials,LONG,13,1 756.20,INR,22-Apr-2025
+ME-012,Demo Owner A,HDFCBANK,HDFC Bank,Financials,EXIT,66,1 756.21,INR,19-Oct-2025
+ME-020,Demo Owner A,ICICIBANK,ICICI Bank,Financials,LONG,98,1 128.96,INR,11-Mar-2024
+ME-021,Demo Owner A,ICICIBANK,ICICI Bank,Financials,LONG,15,942.36,INR,17-May-2025
+ME-022,Demo Owner A,ICICIBANK,ICICI Bank,Financials,EXIT,73,1 014.89,INR,18-Nov-2025
+ME-040,Demo Owner A,NTPC,NTPC,Energy,LONG,63,283.64,INR,06-May-2024
+ME-041,Demo Owner A,NTPC,NTPC,Energy,LONG,9,375.51,INR,20-Jul-2025
+ME-042,Demo Owner A,NTPC,NTPC,Energy,EXIT,62,318.36,INR,10-Sep-2025
+ME-050,Demo Owner A,SUNPHARMA,Sun Pharmaceutical Industries,Healthcare,LONG,31,1 472.84,INR,13-Jun-2024
+ME-051,Demo Owner A,SUNPHARMA,Sun Pharmaceutical Industries,Healthcare,LONG,30,1 229.00,INR,07-Aug-2025
+ME-052,Demo Owner A,SUNPHARMA,Sun Pharmaceutical Industries,Healthcare,EXIT,26,1 228.82,INR,03-Oct-2025
+ME-100,Demo Owner B, tcs.ns ,Tata Consultancy Services,Technology,LONG,34,3 430.57,INR,21-Feb-2024
+ME-101,Demo Owner B,TCS,Tata Consultancy Services,Technology,LONG,40,3 745.96,INR,16-Mar-2025
+ME-102,Demo Owner B,TCS,Tata Consultancy Services,Technology,EXIT,14,3 290.24,INR,10-Sep-2025
+ME-110,Demo Owner B, HDFCBANK-EQ ,HDFC Bank,Financials,LONG,5,1 787.35,INR,24-Mar-2024
+ME-111,Demo Owner B,HDFCBANK,HDFC Bank,Financials,LONG,21,1 510.14,INR,07-Apr-2025
+ME-112,Demo Owner B,HDFCBANK,HDFC Bank,Financials,EXIT,1,1 633.37,INR,17-Oct-2025
+ME-130,Demo Owner B,RELIANCE,Reliance Industries,Energy,LONG,65,1 529.75,INR,14-May-2024
+ME-131,Demo Owner B,RELIANCE,Reliance Industries,Energy,LONG,34,1 156.91,INR,04-Jun-2025
+ME-132,Demo Owner B,RELIANCE,Reliance Industries,Energy,EXIT,62,1 349.89,INR,17-Dec-2025
+ME-140,Demo Owner B,NTPC,NTPC,Energy,LONG,17,322.22,INR,21-Jun-2024
+ME-141,Demo Owner B,NTPC,NTPC,Energy,LONG,35,374.95,INR,06-Jul-2025
+ME-142,Demo Owner B,NTPC,NTPC,Energy,EXIT,12,359.20,INR,25-Sep-2025
+ME-150,Demo Owner B,SUNPHARMA,Sun Pharmaceutical Industries,Healthcare,LONG,93,1 447.24,INR,23-Jul-2024
+ME-151,Demo Owner B,SUNPHARMA,Sun Pharmaceutical Industries,Healthcare,LONG,19,1 139.65,INR,24-Aug-2025
+ME-200,Demo Owner C, tcs.ns ,Tata Consultancy Services,Technology,LONG,53,3 080.72,INR,20-Mar-2024
+ME-201,Demo Owner C,TCS,Tata Consultancy Services,Technology,LONG,28,3 080.69,INR,11-Mar-2025
+ME-202,Demo Owner C,TCS,Tata Consultancy Services,Technology,EXIT,6,3 535.07,INR,11-Sep-2025
+ME-220,Demo Owner C,ICICIBANK,ICICI Bank,Financials,LONG,49,1 138.54,INR,09-May-2024
+ME-221,Demo Owner C,ICICIBANK,ICICI Bank,Financials,LONG,37,1 242.05,INR,12-May-2025
+ME-222,Demo Owner C,ICICIBANK,ICICI Bank,Financials,EXIT,47,1 024.70,INR,09-Nov-2025
+ME-230,Demo Owner C,RELIANCE,Reliance Industries,Energy,LONG,24,1 465.13,INR,12-Jun-2024
+ME-231,Demo Owner C,RELIANCE,Reliance Industries,Energy,LONG,20,1 388.77,INR,21-Jun-2025
+ME-232,Demo Owner C,RELIANCE,Reliance Industries,Energy,EXIT,10,1 259.50,INR,10-Dec-2025
+ME-240,Demo Owner C,NTPC,NTPC,Energy,LONG,97,375.50,INR,16-Jul-2024
+ME-241,Demo Owner C,NTPC,NTPC,Energy,LONG,33,290.13,INR,14-Jul-2025
+ME-250,Demo Owner C,SUNPHARMA,Sun Pharmaceutical Industries,Healthcare,LONG,62,1 344.83,INR,24-Aug-2024
+ME-251,Demo Owner C,SUNPHARMA,Sun Pharmaceutical Industries,Healthcare,LONG,4,1 178.23,INR,03-Aug-2025
+ME-252,Demo Owner C,SUNPHARMA,Sun Pharmaceutical Industries,Healthcare,EXIT,20,1 433.70,INR,06-Oct-2025
+ME-310,Demo Owner D, HDFCBANK-EQ ,HDFC Bank,Financials,LONG,89,1 771.36,INR,13-May-2024
+ME-311,Demo Owner D,HDFCBANK,HDFC Bank,Financials,LONG,35,1 524.93,INR,07-Apr-2025
+ME-312,Demo Owner D,HDFCBANK,HDFC Bank,Financials,EXIT,59,1 478.95,INR,08-Oct-2025
+ME-320,Demo Owner D,ICICIBANK,ICICI Bank,Financials,LONG,89,952.54,INR,06-Jun-2024
+ME-321,Demo Owner D,ICICIBANK,ICICI Bank,Financials,LONG,27,1 128.76,INR,10-May-2025
+ME-322,Demo Owner D,ICICIBANK,ICICI Bank,Financials,EXIT,7,1 118.64,INR,08-Nov-2025
+ME-330,Demo Owner D,RELIANCE,Reliance Industries,Energy,LONG,75,1 259.60,INR,11-Jul-2024
+ME-331,Demo Owner D,RELIANCE,Reliance Industries,Energy,LONG,26,1 156.83,INR,16-Jun-2025
+ME-340,Demo Owner D,NTPC,NTPC,Energy,LONG,30,296.95,INR,23-Aug-2024
+ME-341,Demo Owner D,NTPC,NTPC,Energy,LONG,6,350.20,INR,14-Jul-2025
+ME-342,Demo Owner D,NTPC,NTPC,Energy,EXIT,28,293.56,INR,22-Sep-2025
+meridian-identical-legitimate,Demo Owner A, tcs.ns ,Tata Consultancy Services,Technology,LONG,74,4 025.74,INR,05-Jan-2024
+ME-000,Demo Owner A, tcs.ns ,Tata Consultancy Services,Technology,LONG,74,4 025.74,INR,05-Jan-2024
+meridian-missing,, tcs.ns ,Tata Consultancy Services,Technology,LONG,74,4 025.74,INR,05-Jan-2024
+meridian-bad-quantity,Demo Owner A, tcs.ns ,Tata Consultancy Services,Technology,LONG,-5,4 025.74,INR,05-Jan-2024
+meridian-bad-date,Demo Owner A, tcs.ns ,Tata Consultancy Services,Technology,LONG,74,4 025.74,INR,missing-date
+meridian-bad-currency,Demo Owner A, tcs.ns ,Tata Consultancy Services,Technology,LONG,74,4 025.74,USD,05-Jan-2024
+meridian-oversell,Demo Owner A, tcs.ns ,Tata Consultancy Services,Technology,EXIT,5000,4 025.74,INR,05-Jan-2024

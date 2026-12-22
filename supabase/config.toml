@@ -1,0 +1,21 @@
+project_id = "portfolioiq"
+
+[db]
+major_version = 15
+
+[auth]
+enabled = true
+site_url = "http://localhost:3000"
+additional_redirect_urls = [
+  "http://localhost:3000/auth/callback?next=/workspace",
+  "http://localhost:3000/auth/callback?next=/onboarding",
+  "http://localhost:3000/auth/callback?next=/reset-password",
+  "http://localhost:3300/auth/callback?next=/workspace",
+  "http://localhost:3300/auth/callback?next=/onboarding",
+  "http://localhost:3300/auth/callback?next=/reset-password"
+]
+enable_signup = true
+
+[auth.email]
+enable_signup = true
+enable_confirmations = true

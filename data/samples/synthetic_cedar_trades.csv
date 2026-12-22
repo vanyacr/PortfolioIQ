@@ -1,0 +1,58 @@
+Trade Id,Account Holder,Symbol,Issuer,Industry,Side,Shares,Trade Price,Ccy,Trade Date
+CE-010,Demo Owner A,nse:infy,Infosys,Technology,B,65,"1,416.83",INR,2024-02-12
+CE-011,Demo Owner A,INFY,Infosys,Technology,B,10,"1,708.95",INR,2025-02-23
+CE-012,Demo Owner A,INFY,Infosys,Technology,S,6,"1,694.28",INR,2025-10-13
+CE-020,Demo Owner A, HDFCBANK-EQ ,HDFC Bank,Financials,B,44,"1,448.27",INR,2024-03-10
+CE-021,Demo Owner A,HDFCBANK,HDFC Bank,Financials,B,33,"1,848.86",INR,2025-03-09
+CE-022,Demo Owner A,HDFCBANK,HDFC Bank,Financials,S,40,"1,510.09",INR,2025-11-09
+CE-030,Demo Owner A,ICICIBANK,ICICI Bank,Financials,B,69,"1,108.32",INR,2024-04-20
+CE-031,Demo Owner A,ICICIBANK,ICICI Bank,Financials,B,31,"1,128.38",INR,2025-04-16
+CE-040,Demo Owner A,RELIANCE,Reliance Industries,Energy,B,46,"1,401.60",INR,2024-05-09
+CE-041,Demo Owner A,RELIANCE,Reliance Industries,Energy,B,9,"1,349.62",INR,2025-05-25
+CE-042,Demo Owner A,RELIANCE,Reliance Industries,Energy,S,42,"1,259.51",INR,2025-09-06
+CE-100,Demo Owner B, tcs.ns ,Tata Consultancy Services,Technology,B,108,"3,850.98",INR,2024-02-21
+CE-101,Demo Owner B,TCS,Tata Consultancy Services,Technology,B,29,"3,220.04",INR,2025-01-25
+CE-102,Demo Owner B,TCS,Tata Consultancy Services,Technology,S,35,"3,675.70",INR,2025-09-17
+CE-110,Demo Owner B,nse:infy,Infosys,Technology,B,90,"1,329.46",INR,2024-03-04
+CE-111,Demo Owner B,INFY,Infosys,Technology,B,12,"1,767.11",INR,2025-02-07
+CE-112,Demo Owner B,INFY,Infosys,Technology,S,33,"1,737.76",INR,2025-10-03
+CE-120,Demo Owner B, HDFCBANK-EQ ,HDFC Bank,Financials,B,95,"1,802.76",INR,2024-04-06
+CE-121,Demo Owner B,HDFCBANK,HDFC Bank,Financials,B,2,"1,648.08",INR,2025-03-04
+CE-130,Demo Owner B,ICICIBANK,ICICI Bank,Financials,B,110,"1,066.98",INR,2024-05-20
+CE-131,Demo Owner B,ICICIBANK,ICICI Bank,Financials,B,40,973.78,INR,2025-04-10
+CE-132,Demo Owner B,ICICIBANK,ICICI Bank,Financials,S,108,941.97,INR,2025-12-16
+CE-150,Demo Owner B,NTPC,NTPC,Energy,B,21,284.14,INR,2024-07-23
+CE-151,Demo Owner B,NTPC,NTPC,Energy,B,14,356.76,INR,2025-06-20
+CE-200,Demo Owner C, tcs.ns ,Tata Consultancy Services,Technology,B,62,"3,395.58",INR,2024-03-23
+CE-201,Demo Owner C,TCS,Tata Consultancy Services,Technology,B,13,"3,885.21",INR,2025-01-05
+CE-202,Demo Owner C,TCS,Tata Consultancy Services,Technology,S,58,"3,745.04",INR,2025-09-13
+CE-210,Demo Owner C,nse:infy,Infosys,Technology,B,21,"1,343.50",INR,2024-04-22
+CE-211,Demo Owner C,INFY,Infosys,Technology,B,37,"1,387.38",INR,2025-02-22
+CE-220,Demo Owner C, HDFCBANK-EQ ,HDFC Bank,Financials,B,73,"1,478.85",INR,2024-05-10
+CE-221,Demo Owner C,HDFCBANK,HDFC Bank,Financials,B,41,"1,356.16",INR,2025-03-25
+CE-222,Demo Owner C,HDFCBANK,HDFC Bank,Financials,S,12,"1,478.60",INR,2025-11-20
+CE-240,Demo Owner C,RELIANCE,Reliance Industries,Energy,B,40,"1,414.21",INR,2024-07-21
+CE-241,Demo Owner C,RELIANCE,Reliance Industries,Energy,B,15,"1,247.03",INR,2025-05-20
+CE-250,Demo Owner C,NTPC,NTPC,Energy,B,12,305.77,INR,2024-08-16
+CE-251,Demo Owner C,NTPC,NTPC,Energy,B,27,309.48,INR,2025-06-13
+CE-252,Demo Owner C,NTPC,NTPC,Energy,S,8,309.66,INR,2025-10-22
+CE-300,Demo Owner D, tcs.ns ,Tata Consultancy Services,Technology,B,44,"3,885.62",INR,2024-04-22
+CE-301,Demo Owner D,TCS,Tata Consultancy Services,Technology,B,29,"4,165.09",INR,2025-01-19
+CE-310,Demo Owner D,nse:infy,Infosys,Technology,B,33,"1,562.86",INR,2024-05-23
+CE-311,Demo Owner D,INFY,Infosys,Technology,B,21,"1,314.13",INR,2025-02-25
+CE-312,Demo Owner D,INFY,Infosys,Technology,S,15,"1,621.03",INR,2025-10-25
+CE-330,Demo Owner D,ICICIBANK,ICICI Bank,Financials,B,68,963.37,INR,2024-07-09
+CE-331,Demo Owner D,ICICIBANK,ICICI Bank,Financials,B,21,"1,242.73",INR,2025-04-22
+CE-340,Demo Owner D,RELIANCE,Reliance Industries,Energy,B,75,"1,400.73",INR,2024-08-18
+CE-341,Demo Owner D,RELIANCE,Reliance Industries,Energy,B,9,"1,388.62",INR,2025-05-16
+CE-342,Demo Owner D,RELIANCE,Reliance Industries,Energy,S,44,"1,247.15",INR,2025-09-04
+CE-350,Demo Owner D,NTPC,NTPC,Energy,B,20,318.86,INR,2024-01-03
+CE-351,Demo Owner D,NTPC,NTPC,Energy,B,34,306.23,INR,2025-06-03
+CE-352,Demo Owner D,NTPC,NTPC,Energy,S,3,311.90,INR,2025-10-18
+cedar-identical-legitimate,Demo Owner A,nse:infy,Infosys,Technology,B,65,"1,416.83",INR,2024-02-12
+CE-010,Demo Owner A,nse:infy,Infosys,Technology,B,65,"1,416.83",INR,2024-02-12
+cedar-missing,,nse:infy,Infosys,Technology,B,65,"1,416.83",INR,2024-02-12
+cedar-bad-quantity,Demo Owner A,nse:infy,Infosys,Technology,B,-5,"1,416.83",INR,2024-02-12
+cedar-bad-date,Demo Owner A,nse:infy,Infosys,Technology,B,65,"1,416.83",INR,missing-date
+cedar-bad-currency,Demo Owner A,nse:infy,Infosys,Technology,B,65,"1,416.83",USD,2024-02-12
+cedar-oversell,Demo Owner A,nse:infy,Infosys,Technology,S,5000,"1,416.83",INR,2024-02-12

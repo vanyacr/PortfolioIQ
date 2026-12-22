@@ -1,0 +1,31 @@
+[theme]
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "medium"
+font = "sans-serif"
+metricValueFontSize = "1.45rem"
+paddingTop = "2.75rem"
+paddingBottom = "3rem"
+
+[theme.dark]
+primaryColor = "#35D6B3"
+backgroundColor = "#0B1323"
+secondaryBackgroundColor = "#142139"
+textColor = "#EDF4FF"
+borderColor = "#30405A"
+chartCategoricalColors = ["#35D6B3", "#79A9FF", "#F4B978", "#BA9BFF", "#77CDE7", "#F08BA4", "#A1DB8A", "#E1C769"]
+
+[theme.light]
+primaryColor = "#067866"
+backgroundColor = "#F6F9FD"
+secondaryBackgroundColor = "#E9F0F9"
+textColor = "#172B46"
+borderColor = "#CCD8E8"
+chartCategoricalColors = ["#067866", "#3568BC", "#A25514", "#7754AA", "#11788C", "#B24568", "#477C38", "#8C6C0D"]
+
+[browser]
+gatherUsageStats = false
+
+[server]
+address = "127.0.0.1"
+maxUploadSize = 5

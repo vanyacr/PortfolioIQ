@@ -1,0 +1,1 @@
+-- Demo data is generated in memory by FastAPI. Authenticated tables start empty.

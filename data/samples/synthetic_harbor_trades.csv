@@ -1,0 +1,60 @@
+Execution Ref;Client;Instrument;Security Name;Sector Group;Action;Units Filled;Execution Rate;Settle Currency;Execution Day
+HA-000;Demo Owner A; tcs.ns ;Tata Consultancy Services;Technology;PURCHASE;38;3.850,50;INR;03/01/2024
+HA-001;Demo Owner A;TCS;Tata Consultancy Services;Technology;PURCHASE;4;3.080,83;INR;09/02/2025
+HA-010;Demo Owner A;nse:infy;Infosys;Technology;PURCHASE;74;1.562,59;INR;15/02/2024
+HA-011;Demo Owner A;INFY;Infosys;Technology;PURCHASE;25;1.416,49;INR;08/03/2025
+HA-012;Demo Owner A;INFY;Infosys;Technology;DISPOSAL;6;1.387,97;INR;24/10/2025
+HA-020;Demo Owner A; HDFCBANK-EQ ;HDFC Bank;Financials;PURCHASE;11;1.617,58;INR;15/03/2024
+HA-021;Demo Owner A;HDFCBANK;HDFC Bank;Financials;PURCHASE;34;1.602,34;INR;12/04/2025
+HA-022;Demo Owner A;HDFCBANK;HDFC Bank;Financials;DISPOSAL;8;1.771,27;INR;14/11/2025
+HA-030;Demo Owner A;RELIANCE;Reliance Industries;Energy;PURCHASE;98;1.336,61;INR;11/04/2024
+HA-031;Demo Owner A;RELIANCE;Reliance Industries;Energy;PURCHASE;23;1.336,71;INR;12/05/2025
+HA-050;Demo Owner A;TATAMOTORS;Tata Motors;Consumer Discretionary;PURCHASE;97;655,93;INR;25/06/2024
+HA-051;Demo Owner A;TATAMOTORS;Tata Motors;Consumer Discretionary;PURCHASE;14;850,58;INR;04/07/2025
+HA-052;Demo Owner A;TATAMOTORS;Tata Motors;Consumer Discretionary;DISPOSAL;84;669,88;INR;20/10/2025
+HA-100;Demo Owner B; tcs.ns ;Tata Consultancy Services;Technology;PURCHASE;41;4.165,93;INR;16/02/2024
+HA-101;Demo Owner B;TCS;Tata Consultancy Services;Technology;PURCHASE;20;3.850,26;INR;21/02/2025
+HA-102;Demo Owner B;TCS;Tata Consultancy Services;Technology;DISPOSAL;17;3.185,26;INR;03/09/2025
+HA-110;Demo Owner B;nse:infy;Infosys;Technology;PURCHASE;23;1.446,20;INR;09/03/2024
+HA-111;Demo Owner B;INFY;Infosys;Technology;PURCHASE;42;1.621,46;INR;15/03/2025
+HA-112;Demo Owner B;INFY;Infosys;Technology;DISPOSAL;19;1.679,02;INR;15/10/2025
+HA-120;Demo Owner B; HDFCBANK-EQ ;HDFC Bank;Financials;PURCHASE;56;1.386,37;INR;15/04/2024
+HA-121;Demo Owner B;HDFCBANK;HDFC Bank;Financials;PURCHASE;38;1.617,42;INR;16/04/2025
+HA-140;Demo Owner B;SUNPHARMA;Sun Pharmaceutical Industries;Healthcare;PURCHASE;60;1.165,56;INR;11/06/2024
+HA-141;Demo Owner B;SUNPHARMA;Sun Pharmaceutical Industries;Healthcare;PURCHASE;30;1.498,21;INR;11/06/2025
+HA-142;Demo Owner B;SUNPHARMA;Sun Pharmaceutical Industries;Healthcare;DISPOSAL;13;1.204,04;INR;25/09/2025
+HA-150;Demo Owner B;TATAMOTORS;Tata Motors;Consumer Discretionary;PURCHASE;60;800,01;INR;19/07/2024
+HA-151;Demo Owner B;TATAMOTORS;Tata Motors;Consumer Discretionary;PURCHASE;20;799,35;INR;16/07/2025
+HA-200;Demo Owner C; tcs.ns ;Tata Consultancy Services;Technology;PURCHASE;78;3.920,27;INR;11/03/2024
+HA-201;Demo Owner C;TCS;Tata Consultancy Services;Technology;PURCHASE;22;4.235,99;INR;04/02/2025
+HA-202;Demo Owner C;TCS;Tata Consultancy Services;Technology;DISPOSAL;42;4.095,91;INR;17/09/2025
+HA-210;Demo Owner C;nse:infy;Infosys;Technology;PURCHASE;15;1.723,47;INR;25/04/2024
+HA-211;Demo Owner C;INFY;Infosys;Technology;PURCHASE;9;1.329,17;INR;12/03/2025
+HA-230;Demo Owner C;RELIANCE;Reliance Industries;Energy;PURCHASE;21;1.388,32;INR;23/06/2024
+HA-231;Demo Owner C;RELIANCE;Reliance Industries;Energy;PURCHASE;26;1.182,75;INR;20/05/2025
+HA-232;Demo Owner C;RELIANCE;Reliance Industries;Energy;DISPOSAL;3;1.388,46;INR;15/12/2025
+HA-240;Demo Owner C;SUNPHARMA;Sun Pharmaceutical Industries;Healthcare;PURCHASE;32;1.511,29;INR;15/07/2024
+HA-241;Demo Owner C;SUNPHARMA;Sun Pharmaceutical Industries;Healthcare;PURCHASE;12;1.203,51;INR;25/06/2025
+HA-250;Demo Owner C;TATAMOTORS;Tata Motors;Consumer Discretionary;PURCHASE;49;641,07;INR;06/08/2024
+HA-251;Demo Owner C;TATAMOTORS;Tata Motors;Consumer Discretionary;PURCHASE;33;778,59;INR;17/07/2025
+HA-252;Demo Owner C;TATAMOTORS;Tata Motors;Consumer Discretionary;DISPOSAL;49;648,27;INR;19/10/2025
+HA-300;Demo Owner D; tcs.ns ;Tata Consultancy Services;Technology;PURCHASE;63;3.395,39;INR;20/04/2024
+HA-301;Demo Owner D;TCS;Tata Consultancy Services;Technology;PURCHASE;16;3.990,15;INR;06/02/2025
+HA-320;Demo Owner D; HDFCBANK-EQ ;HDFC Bank;Financials;PURCHASE;42;1.509,85;INR;03/06/2024
+HA-321;Demo Owner D;HDFCBANK;HDFC Bank;Financials;PURCHASE;19;1.833,44;INR;14/04/2025
+HA-322;Demo Owner D;HDFCBANK;HDFC Bank;Financials;DISPOSAL;20;1.771,45;INR;22/11/2025
+HA-330;Demo Owner D;RELIANCE;Reliance Industries;Energy;PURCHASE;33;1.272,77;INR;09/07/2024
+HA-331;Demo Owner D;RELIANCE;Reliance Industries;Energy;PURCHASE;30;1.182,37;INR;17/05/2025
+HA-340;Demo Owner D;SUNPHARMA;Sun Pharmaceutical Industries;Healthcare;PURCHASE;22;1.126,49;INR;24/08/2024
+HA-341;Demo Owner D;SUNPHARMA;Sun Pharmaceutical Industries;Healthcare;PURCHASE;13;1.523,48;INR;19/06/2025
+HA-342;Demo Owner D;SUNPHARMA;Sun Pharmaceutical Industries;Healthcare;DISPOSAL;16;1.344,56;INR;22/09/2025
+HA-350;Demo Owner D;TATAMOTORS;Tata Motors;Consumer Discretionary;PURCHASE;12;749,27;INR;13/01/2024
+HA-351;Demo Owner D;TATAMOTORS;Tata Motors;Consumer Discretionary;PURCHASE;27;677,10;INR;24/07/2025
+HA-352;Demo Owner D;TATAMOTORS;Tata Motors;Consumer Discretionary;DISPOSAL;11;850,06;INR;15/10/2025
+harbor-identical-legitimate;Demo Owner A; tcs.ns ;Tata Consultancy Services;Technology;PURCHASE;38;3.850,50;INR;03/01/2024
+HA-000;Demo Owner A; tcs.ns ;Tata Consultancy Services;Technology;PURCHASE;38;3.850,50;INR;03/01/2024
+harbor-missing;; tcs.ns ;Tata Consultancy Services;Technology;PURCHASE;38;3.850,50;INR;03/01/2024
+harbor-bad-quantity;Demo Owner A; tcs.ns ;Tata Consultancy Services;Technology;PURCHASE;-5;3.850,50;INR;03/01/2024
+harbor-bad-date;Demo Owner A; tcs.ns ;Tata Consultancy Services;Technology;PURCHASE;38;3.850,50;INR;missing-date
+harbor-bad-currency;Demo Owner A; tcs.ns ;Tata Consultancy Services;Technology;PURCHASE;38;3.850,50;USD;03/01/2024
+harbor-oversell;Demo Owner A; tcs.ns ;Tata Consultancy Services;Technology;DISPOSAL;5000;3.850,50;INR;03/01/2024

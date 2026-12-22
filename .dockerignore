@@ -1,0 +1,15 @@
+.venv
+.git
+**/__pycache__
+.pytest_cache
+data/local
+uploads
+*.sqlite*
+**/.venv
+**/node_modules
+**/.next
+**/.env*
+**/test-results
+**/playwright-report
+supabase/.temp/
+supabase/.branches/
